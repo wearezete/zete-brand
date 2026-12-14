@@ -6,124 +6,192 @@ Version: 1.0.0
 
 ZETE's visual identity is built around simplicity, balance and timelessness.
 
-The primary palette is monochromatic, complemented by a deep green accent that introduces personality without compromising the brand's versatility.
+The brand uses a predominantly grayscale color system, complemented by a deep green accent that introduces personality while preserving its versatility.
 
-The color system is designed to support different products, industries and technological applications.
+The color system is designed to support institutional communication across different products, industries and technological domains.
 
-## 2. Primary colors
+## 2. Official color palette
 
-| Color | HEX | RGB |
-|---|---|---|
-| ZETE Charcoal | #363636 | 54, 54, 54 |
-| ZETE Gray | #A0A0A0 | 160, 160, 160 |
+| Color | HEX | RGB | Role |
+|---|---|---|---|
+| ZETE Charcoal | #363636 | 54, 54, 54 | Primary |
+| ZETE Graphite | #5D5D5D | 93, 93, 93 | Secondary |
+| ZETE Gray | #A0A0A0 | 160, 160, 160 | Secondary |
+| ZETE Deep Forest | #3E5945 | 62, 89, 69 | Accent |
+| ZETE Off White | #F5F5F5 | 245, 245, 245 | Neutral |
+| ZETE White | #FFFFFF | 255, 255, 255 | Neutral |
+
+## 3. Primary and secondary colors
 
 ### ZETE Charcoal
 
-The primary institutional color.
+HEX: #363636
 
-Applications:
+The primary institutional color, representing technical precision, maturity and simplicity.
 
-- Official logo
-- Headlines and typography
-- Institutional communication
-- Dark backgrounds
+Recommended applications:
+
+- Primary logo lettering
+- Headlines and body text
+- Institutional backgrounds
 - Primary graphic elements
+- Corporate communication
+
+### ZETE Graphite
+
+HEX: #5D5D5D
+
+An intermediate grayscale color that provides visual hierarchy and balance.
+
+Recommended applications:
+
+- Secondary logo components
+- Supporting typography
+- Institutional graphics
+- Secondary icons
+- Supporting visual elements
 
 ### ZETE Gray
 
-The secondary institutional color.
+HEX: #A0A0A0
 
-Applications:
+A lighter grayscale color used to create contrast and visual rhythm within the institutional identity.
 
-- Secondary logo elements
-- Supporting graphics
+Recommended applications:
+
+- Segmented diagonal strokes of the Z symbol
+- Secondary logo components
 - Decorative elements
-- Icons and dividers
-- Neutral visual compositions
+- Supporting graphics
+- Non-essential visual details
 
-## 3. Accent color
+## 4. Accent color
 
-| Color | HEX | RGB |
-|---|---|---|
-| ZETE Deep Forest | #3E5945 | 62, 89, 69 |
+### ZETE Deep Forest
+
+HEX: #3E5945
 
 Deep Forest represents growth, balance and purposeful innovation.
 
-Although its selection is inspired by ZETE's first market, football, the color is not intended to restrict the brand to a specific industry.
+Its selection is inspired by ZETE's first market, football, without restricting the company to a specific industry.
 
-Applications:
+Recommended applications:
 
 - Primary calls to action
 - Interactive elements
 - Selected and active states
 - Editorial highlights
-- Institutional graphics
-- Supporting visual compositions
+- Institutional illustrations
+- Supporting graphics
 
-The accent color must not replace the primary monochromatic identity.
+Deep Forest is a complementary color and must not replace the primary grayscale identity.
 
-## 4. Neutral colors
+## 5. Neutral colors
 
-| Color | HEX | RGB |
-|---|---|---|
-| ZETE White | #FFFFFF | 255, 255, 255 |
-| ZETE Off White | #F5F5F5 | 245, 245, 245 |
+### ZETE Off White
 
-Neutral colors provide visual clarity, contrast and breathing room.
+HEX: #F5F5F5
 
-They should be used primarily for backgrounds, surfaces and supporting layouts.
+Recommended for secondary backgrounds, cards, sections and neutral surfaces.
 
-## 5. Color hierarchy
+### ZETE White
 
-The recommended distribution of colors is:
+HEX: #FFFFFF
 
-- 65% — Charcoal and Gray
+Recommended for primary light backgrounds, negative logo applications and text on suitable dark surfaces.
+
+## 6. Color hierarchy
+
+The institutional identity should remain predominantly grayscale.
+
+The recommended distribution is:
+
+- 65% — Charcoal, Graphite and Gray
 - 25% — White and Off White
 - 10% — Deep Forest
 
-These proportions are flexible guidelines rather than mandatory rules.
+These proportions are indicative rather than mandatory and may be adapted to individual compositions.
 
-## 6. Logo applications
+The accent color should be used intentionally, preserving the minimalist character of the brand.
 
-The official ZETE logo remains primarily monochromatic.
+## 7. Logo color system
 
-Deep Forest is a complementary communication color and is not a mandatory component of the official logo.
+The primary ZETE logo uses three grayscale colors:
 
-Approved logo variations must be maintained in the `assets/logos/` directory.
+- ZETE Charcoal
+- ZETE Graphite
+- ZETE Gray
 
-## 7. Accessibility
+White is used in approved negative and monochromatic applications.
 
-All digital applications must consider readability, contrast and accessibility.
+Deep Forest is not part of the primary logo composition.
 
-- Avoid using ZETE Gray for small text on white backgrounds.
-- Use ZETE Charcoal for primary text on light surfaces.
-- Validate contrast before applying accent colors to text or interactive elements.
+Only approved logo variations maintained in the brand repository should be used.
+
+Unauthorized recoloring of the logo is not permitted.
+
+## 8. Background applications
+
+### Light backgrounds
+
+Use the primary grayscale logo or the approved dark monochrome variation.
+
+### Dark backgrounds
+
+Use the approved tonal reverse or white monochrome variation.
+
+### Colored backgrounds
+
+Use an approved monochrome variation that provides sufficient contrast.
+
+### Photographic backgrounds
+
+Ensure adequate visual separation between the logo and the underlying image.
+
+When necessary, use a solid neutral background.
+
+## 9. Accessibility
+
+Digital applications should aim for WCAG AA compliance.
+
+- Use Charcoal for primary text on light backgrounds.
+- Use Graphite for secondary text when sufficient contrast is maintained.
+- Avoid using Gray for essential text on white or light backgrounds.
+- Use White for text on suitable dark surfaces.
+- Validate contrast before applying Deep Forest to interactive elements.
 - Do not rely exclusively on color to communicate information.
-- Aim for WCAG AA compliance across digital products and institutional websites.
+- Preserve readability across light and dark interfaces.
 
-## 8. Design tokens
+## 10. Design tokens
 
 ```css
 :root {
-  /* Primary colors */
+  /* Primary and secondary colors */
   --zete-charcoal: #363636;
+  --zete-graphite: #5d5d5d;
   --zete-gray: #a0a0a0;
 
   /* Accent color */
   --zete-deep-forest: #3e5945;
 
   /* Neutral colors */
-  --zete-white: #ffffff;
   --zete-off-white: #f5f5f5;
+  --zete-white: #ffffff;
 }
 ```
 
-## 9. Product independence
+## 11. Product independence
 
-Products developed by ZETE may maintain independent color systems according to their own identity, audience and market.
+Products developed by ZETE may maintain independent color systems according to their identity, audience, functional requirements and market positioning.
 
 The institutional palette does not impose visual restrictions on SOFI or future products.
 
+## 12. Brand governance
+
+Changes to the official color palette must be documented and reviewed before implementation.
+
+All institutional materials should reference the official color values defined in this document.
+
 ---
 
-ZETE — Brand Guidelines
+**ZETE — Brand Guidelines**
