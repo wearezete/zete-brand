@@ -1,0 +1,123 @@
+/**
+ * ZETE — Brand Design Tokens
+ *
+ * Version: 1.0.0
+ * Source: github.com/wearezete/zete-brand
+ */
+
+:root {
+  /* ========================================
+     1. Brand Colors
+     ======================================== */
+
+  --zete-charcoal: #363636;
+  --zete-graphite: #5d5d5d;
+  --zete-gray: #a0a0a0;
+  --zete-deep-forest: #3e5945;
+  --zete-off-white: #f5f5f5;
+  --zete-white: #ffffff;
+
+  /* ========================================
+     2. Typography — Font Family
+     ======================================== */
+
+  --zete-font-family: "Manrope", system-ui, sans-serif;
+
+  /* ========================================
+     3. Typography — Font Weights
+     ======================================== */
+
+  --zete-font-extralight: 200;
+  --zete-font-light: 300;
+  --zete-font-regular: 400;
+  --zete-font-medium: 500;
+  --zete-font-semibold: 600;
+  --zete-font-bold: 700;
+  --zete-font-extrabold: 800;
+
+  /* ========================================
+     4. Typography — Font Sizes
+     ======================================== */
+
+  --zete-text-xs: 0.75rem;
+  --zete-text-sm: 0.875rem;
+  --zete-text-base: 1rem;
+  --zete-text-lg: 1.125rem;
+
+  --zete-heading-4: 1.375rem;
+  --zete-heading-3: 1.75rem;
+  --zete-heading-2: 2.25rem;
+  --zete-heading-1: 3rem;
+
+  --zete-display: 3.5rem;
+  --zete-display-xl: 4.5rem;
+
+  /* ========================================
+     5. Typography — Line Heights
+     ======================================== */
+
+  --zete-leading-tight: 1.1;
+  --zete-leading-heading-1: 1.2;
+  --zete-leading-heading: 1.25;
+  --zete-leading-heading-3: 1.3;
+  --zete-leading-heading-4: 1.35;
+  --zete-leading-label: 1.4;
+  --zete-leading-normal: 1.5;
+  --zete-leading-relaxed: 1.6;
+
+  /* ========================================
+     6. Typography — Letter Spacing
+     ======================================== */
+
+  --zete-tracking-display: -0.04em;
+  --zete-tracking-tight: -0.03em;
+  --zete-tracking-heading: -0.02em;
+  --zete-tracking-normal: 0;
+  --zete-tracking-label: 0.08em;
+
+  /* ========================================
+     7. Semantic Colors — Light Theme
+     ======================================== */
+
+  --zete-background: var(--zete-white);
+  --zete-surface: var(--zete-off-white);
+
+  --zete-text-primary: var(--zete-charcoal);
+  --zete-text-secondary: var(--zete-graphite);
+
+  --zete-border: var(--zete-gray);
+
+  --zete-accent: var(--zete-deep-forest);
+
+  --zete-action-primary: var(--zete-deep-forest);
+  --zete-action-primary-text: var(--zete-white);
+
+  --zete-action-secondary: var(--zete-charcoal);
+  --zete-action-secondary-text: var(--zete-white);
+
+  --zete-focus: var(--zete-deep-forest);
+}
+
+/* ========================================
+   8. Semantic Colors — Dark Theme
+   ======================================== */
+
+[data-theme="dark"] {
+  --zete-background: var(--zete-charcoal);
+  --zete-surface: var(--zete-graphite);
+
+  --zete-text-primary: var(--zete-white);
+  --zete-text-secondary: var(--zete-off-white);
+
+  --zete-border: var(--zete-gray);
+
+  --zete-accent: var(--zete-white);
+
+  --zete-action-primary: var(--zete-white);
+  --zete-action-primary-text: var(--zete-charcoal);
+
+  --zete-action-secondary: var(--zete-gray);
+  --zete-action-secondary-text: var(--zete-charcoal);
+
+  --zete-focus: var(--zete-white);
+}

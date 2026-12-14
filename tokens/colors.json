@@ -1,0 +1,36 @@
+{
+  "brand": "ZETE",
+  "version": "1.0.0",
+  "colors": {
+    "charcoal": {
+      "value": "#363636",
+      "rgb": [54, 54, 54],
+      "role": "primary"
+    },
+    "graphite": {
+      "value": "#5D5D5D",
+      "rgb": [93, 93, 93],
+      "role": "secondary"
+    },
+    "gray": {
+      "value": "#A0A0A0",
+      "rgb": [160, 160, 160],
+      "role": "secondary"
+    },
+    "deepForest": {
+      "value": "#3E5945",
+      "rgb": [62, 89, 69],
+      "role": "accent"
+    },
+    "offWhite": {
+      "value": "#F5F5F5",
+      "rgb": [245, 245, 245],
+      "role": "neutral"
+    },
+    "white": {
+      "value": "#FFFFFF",
+      "rgb": [255, 255, 255],
+      "role": "neutral"
+    }
+  }
+}
